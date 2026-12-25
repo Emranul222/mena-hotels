@@ -270,10 +270,11 @@
 
     /* home: the six latest stories in the three-column offers grid */
     function renderHome(posts) {
-      var sizes = ["s", "l", "m", "s", "l", "m"], cols = [el("div", "news__col"), el("div", "news__col"), el("div", "news__col")];
+      var sizes = ["s", "l", "m", "s", "l", "m"], ratios = ["1176/640", "1176/1324", "920/854", "1000/544", "1176/1324", "1176/1092"], cols = [el("div", "news__col"), el("div", "news__col"), el("div", "news__col")];
       posts.slice(0, 6).forEach(function (p, i) {
         var art = el("article", "news-card");
         var media = el("div", "news-card__media news-card__media--" + sizes[i]);
+        media.style.aspectRatio = ratios[i];
         var img = el("img"); img.src = p.image; img.alt = p.alt || ""; img.loading = "lazy"; media.appendChild(img);
         var text = el("div", "news-card__text"); text.appendChild(el("h3", "news-card__title", p.title));
         var btn = button("Read More", link(p), "ghost");

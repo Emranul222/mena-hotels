@@ -1127,3 +1127,6 @@ a.fcontact--dark:hover{color:var(--cyan)}
 .article--missing{padding:10rem}
 .news__grid[data-news-home]:empty{min-height:20rem}
 .article__text{display:flex;flex-direction:column;gap:3rem}
+[data-news-home] .news-card__media{height:auto}
+[data-news-home] .news-card__media img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero:not(.hero--page) .hero__bg{opacity:1}
