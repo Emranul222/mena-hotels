@@ -237,7 +237,7 @@
     var home = $("[data-news-home]"), page = $("[data-news-page]"), article = $("[data-article]"), related = $("[data-news-related]");
     if (!home && !page && !article) return;
 
-    var HOTEL_NAMES = { plaza: "MENA Plaza Albarsha Dubai", aparthotel: "MENA Aparthotel Dubai", halfmoon: "MENA Halfmoon Bay", tabuk: "MENA Hotel Tabuk", nasiriah: "MENA Hotel Nasiriah", jubail: "MENA Hotel Jubail" };
+    var HOTEL_NAMES = { plaza: "MENA Plaza Albarsha Dubai", aparthotel: "MENA Aparthotel Dubai", halfmoon: "MENA Halfmoon Bay", andalusia: "MENA Andalusia", nasiriah: "MENA Hotel Nasiriah", east: "MENA East Suites" };
     var ARROW = '<svg viewBox="0 0 34 24" aria-hidden="true"><path d="M9 20.25L25.25 4M25.25 16.5V4H12.75"/></svg>';
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
     function link(p) { return "article.html#" + encodeURIComponent(p.slug); }
@@ -414,7 +414,7 @@
      Booking selector: pick a hotel, then go to its booking page.
      BOOKING_LINKS is empty until the hotels' booking URLs are supplied.
      ------------------------------------------------------------------ */
-  var BOOKING_LINKS = { plaza: "", aparthotel: "", halfmoon: "", tabuk: "", nasiriah: "", jubail: "" };
+  var BOOKING_LINKS = { plaza: "", aparthotel: "", halfmoon: "", andalusia: "", nasiriah: "", east: "" };
   $$("[data-booking]").forEach(function (form) {
     var select = $("select", form), status = $("[data-booking-status]", form);
     select.addEventListener("change", function () { status.textContent = ""; });
