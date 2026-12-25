@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Layout from "../components/Layout";
 
 export default function Article() {
@@ -21,15 +22,15 @@ export default function Article() {
         </section>
         <article className="article" data-article="">
           <nav className="crumbs" aria-label="Breadcrumb">
-            <a href="./">
+            <Link href="/">
               Home
-            </a>
+            </Link>
             <span aria-hidden="true">
               /
             </span>
-            <a href="blog">
+            <Link href="/blog">
               News
-            </a>
+            </Link>
             <span aria-hidden="true">
               /
             </span>
@@ -56,7 +57,7 @@ export default function Article() {
                     </svg>
                   </span>
                 </a>
-                <a className="btn btn--outline" href="hotels">
+                <Link className="btn btn--outline" href="/hotels">
                   <span className="btn__label">
                     Book Now
                   </span>
@@ -65,7 +66,7 @@ export default function Article() {
                       <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                     </svg>
                   </span>
-                </a>
+                </Link>
               </div>
             </aside>
             <div className="article__foot">
@@ -83,9 +84,9 @@ export default function Article() {
                   <img src="assets/icons/linkedin.svg" alt="" />
                 </a>
               </div>
-              <a className="link" href="blog">
+              <Link className="link" href="/blog">
                 Back to all news
-              </a>
+              </Link>
             </div>
           </div>
           <nav className="article__nav" aria-label="More stories" data-article-nav="">
@@ -100,7 +101,7 @@ export default function Article() {
               This story is no longer available.
             </p>
             <div className="actions">
-              <a className="btn btn--primary" href="blog">
+              <Link className="btn btn--primary" href="/blog">
                 <span className="btn__label">
                   View all news
                 </span>
@@ -109,7 +110,7 @@ export default function Article() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -122,7 +123,7 @@ export default function Article() {
           <div className="posts" data-news-related="">
           </div>
           <div className="actions actions--center">
-            <a className="btn btn--primary" href="blog">
+            <Link className="btn btn--primary" href="/blog">
               <span className="btn__label">
                 View all news
               </span>
@@ -131,7 +132,7 @@ export default function Article() {
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
+            </Link>
           </div>
         </section>
         <section className="cta cta--dark">
@@ -145,7 +146,7 @@ export default function Article() {
               </p>
             </div>
             <div className="actions actions--center">
-              <a className="btn btn--primary" href="hotels">
+              <Link className="btn btn--primary" href="/hotels">
                 <span className="btn__label">
                   Book Now
                 </span>
@@ -154,7 +155,7 @@ export default function Article() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>

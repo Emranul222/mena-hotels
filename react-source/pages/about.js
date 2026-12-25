@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Layout from "../components/Layout";
 
 export default function About() {
@@ -327,7 +328,7 @@ export default function About() {
             </article>
           </div>
           <div className="actions actions--center">
-            <a className="btn btn--primary" href="hotels">
+            <Link className="btn btn--primary" href="/hotels">
               <span className="btn__label">
                 Explore Our Hotels
               </span>
@@ -336,7 +337,7 @@ export default function About() {
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
+            </Link>
           </div>
           <svg className="leaf" data-leaf="" aria-hidden="true">
             <use href="#leaf" />

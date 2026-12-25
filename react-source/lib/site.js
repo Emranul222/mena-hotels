@@ -9,16 +9,18 @@
 import gsap from "gsap";
 import { SplitText } from "gsap/SplitText";
 
-// run now if the page has already finished loading
-function onLoad(fn) {
-  if (document.readyState === "complete") fn(); else window.addEventListener("load", fn);
-}
-
-let done = false;
-
 export default function initSite() {
-  if (done) return; // set up once per page load
-  done = true;
+  // everything set up for this page is recorded here and undone by the returned clean-up
+  var cleanups = [];
+  function listen(target, type, fn, opts) { target.addEventListener(type, fn, opts); cleanups.push(function () { target.removeEventListener(type, fn, opts); }); }
+  function every(fn, ms) { var id = setInterval(fn, ms); cleanups.push(function () { clearInterval(id); }); return id; }
+  function watchIO(fn, opts) { var io = new IntersectionObserver(fn, opts); cleanups.push(function () { io.disconnect(); }); return io; }
+  function onLoad(fn) { if (document.readyState === "complete") fn(); else listen(window, "load", fn); }
+  function cleanup() {
+    cleanups.forEach(function (fn) { fn(); });
+    gsap.globalTimeline.getChildren(true, true, true).forEach(function (t) { t.kill(); });
+    document.documentElement.classList.remove("menu-open");
+  }
 
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
@@ -72,7 +74,7 @@ export default function initSite() {
 
     function restart() {
       clearInterval(timer);
-      if (delay && !reduce) timer = setInterval(function () { go(index + 1); }, delay);
+      if (delay && !reduce) timer = every(function () { go(index + 1); }, delay);
     }
 
     if (prev) prev.addEventListener("click", function () { go(Math.max(0, index - 1)); restart(); });
@@ -81,8 +83,8 @@ export default function initSite() {
     // swipe / drag
     var startX = null, moved = 0;
     viewport.addEventListener("pointerdown", function (e) { startX = e.clientX; moved = 0; });
-    window.addEventListener("pointermove", function (e) { if (startX !== null) moved = e.clientX - startX; });
-    window.addEventListener("pointerup", function () {
+    listen(window, "pointermove", function (e) { if (startX !== null) moved = e.clientX - startX; });
+    listen(window, "pointerup", function () {
       if (startX === null) return;
       if (Math.abs(moved) > 50) { go(Math.max(0, Math.min(max, index + (moved < 0 ? 1 : -1)))); restart(); }
       startX = null;
@@ -90,7 +92,7 @@ export default function initSite() {
     viewport.addEventListener("click", function (e) { if (Math.abs(moved) > 10) { e.preventDefault(); } }, true);
     viewport.addEventListener("dragstart", function (e) { e.preventDefault(); });
 
-    window.addEventListener("resize", measure);
+    listen(window, "resize", measure);
     onLoad(measure);
     measure();
     restart();
@@ -142,14 +144,14 @@ export default function initSite() {
 
     var startY = null;
     root.addEventListener("pointerdown", function (e) { if (e.pointerType === "mouse") startY = e.clientY; });
-    window.addEventListener("pointerup", function (e) {
+    listen(window, "pointerup", function (e) {
       if (startY === null) return;
       var d = e.clientY - startY;
       if (Math.abs(d) > 40) go(index + (d < 0 ? 1 : -1));
       startY = null;
     });
 
-    window.addEventListener("resize", function () { go(index, true); });
+    listen(window, "resize", function () { go(index, true); });
     onLoad(function () { go(index, true); });
     go(1, true);
   })();
@@ -224,7 +226,7 @@ export default function initSite() {
     var big = document.createElement("img");
     big.alt = "";
     box.appendChild(big);
-    document.body.appendChild(box);
+    document.body.appendChild(box); cleanups.push(function () { if (box.parentNode) box.parentNode.removeChild(box); });
     function close() { box.classList.remove("is-open"); }
     tiles.forEach(function (t) {
       t.addEventListener("click", function () {
@@ -235,7 +237,7 @@ export default function initSite() {
       });
     });
     box.addEventListener("click", close);
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    listen(document, "keydown", function (e) { if (e.key === "Escape") close(); });
   })();
 
   /* ------------------------------------------------------------------
@@ -367,7 +369,7 @@ export default function initSite() {
       if (page) renderPage(posts);
       if (article) {
         renderArticle(posts);
-        window.addEventListener("hashchange", function () { renderArticle(posts); });
+        listen(window, "hashchange", function () { renderArticle(posts); });
       }
     });
   })();
@@ -460,7 +462,7 @@ export default function initSite() {
     mega.addEventListener("focusout", function (e) { if (!mega.contains(e.relatedTarget)) setMega(false); });
   }
 
-  window.addEventListener("scroll", function () {
+  listen(window, "scroll", function () {
     var y = window.scrollY;
     if (root.classList.contains("menu-open")) { lastY = y; return; }
     if (y < 10 || y < lastY) header.classList.remove("is-hidden");
@@ -487,7 +489,7 @@ export default function initSite() {
   });
   burger.addEventListener("click", function () { setMenu(!root.classList.contains("menu-open")); });
   $$("a", menu).forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { setMenu(false); setMega(false); } });
+  listen(document, "keydown", function (e) { if (e.key === "Escape") { setMenu(false); setMega(false); } });
 
   // in-page anchors
   $$('a[href^="#"]').forEach(function (a) {
@@ -509,7 +511,7 @@ export default function initSite() {
     if (reduce || !("IntersectionObserver" in window)) return;
     var done = false;
     el.textContent = "0" + suffix;
-    new IntersectionObserver(function (entries, io) {
+    watchIO(function (entries, io) {
       entries.forEach(function (en) {
         if (!en.isIntersecting || done) return;
         done = true;
@@ -541,11 +543,11 @@ export default function initSite() {
         setTimeout(function () { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 900);
       }, Math.max(0, (reduce ? 400 : 1900) - (Date.now() - shownAt)));
     };
-    if (document.readyState === "complete") lift(); else window.addEventListener("load", lift);
+    if (document.readyState === "complete") lift(); else listen(window, "load", lift);
     setTimeout(lift, 5000);
   } else runIntro();
 
-  if (!hasGsap || reduce || !("IntersectionObserver" in window)) return; // static layout, no motion
+  if (!hasGsap || reduce || !("IntersectionObserver" in window)) return cleanup; // static layout, no motion
 
   /* ------------------------------------------------------------------
      Scroll animations
@@ -555,7 +557,7 @@ export default function initSite() {
   // run `enter` every time the element comes into view, `leave` when it is fully out again
   function watch(el, enter, leave, opts) {
     var inside = false;
-    new IntersectionObserver(function (entries) {
+    watchIO(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting && !inside) { inside = true; enter(); }
         else if (!en.isIntersecting && inside) { inside = false; if (leave) leave(); }
@@ -617,4 +619,5 @@ export default function initSite() {
   function begin() { fontsReady.then(once); setTimeout(once, 2500); }
   intro = begin;
   if (introDue) begin();
+  return cleanup;
 }

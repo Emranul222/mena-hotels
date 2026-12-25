@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Layout from "../components/Layout";
 
 export default function Dining() {
@@ -72,7 +73,7 @@ export default function Dining() {
                   Take a break over coffee or settle in for a relaxed conversation. La Mode Coffee &amp; More offers a welcoming setting to meet, catch up and enjoy a pause in your day.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="hotels#plaza">
+                  <Link className="btn btn--primary" href="/hotels#plaza">
                     <span className="btn__label">
                       View MENA Plaza Albarsha Dubai
                     </span>
@@ -81,8 +82,8 @@ export default function Dining() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </a>
-                  <a className="btn btn--outline" href="hotels#nasiriah">
+                  </Link>
+                  <Link className="btn btn--outline" href="/hotels#nasiriah">
                     <span className="btn__label">
                       View MENA Hotel Nasiriah
                     </span>
@@ -91,7 +92,7 @@ export default function Dining() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
               </div>
             </article>
@@ -113,7 +114,7 @@ export default function Dining() {
                   Enjoy international dishes alongside Middle Eastern favourites in a welcoming hotel restaurant, suited to an everyday meal or time around the table with family and colleagues.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="hotels#nasiriah">
+                  <Link className="btn btn--primary" href="/hotels#nasiriah">
                     <span className="btn__label">
                       View MENA Hotel Nasiriah
                     </span>
@@ -122,7 +123,7 @@ export default function Dining() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
               </div>
             </article>
@@ -144,7 +145,7 @@ export default function Dining() {
                   Make time for a relaxed meal during your coastal break. Blue Beach Restaurant brings international dining to the resort, with a setting that suits an unhurried meal together.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="hotels#halfmoon">
+                  <Link className="btn btn--primary" href="/hotels#halfmoon">
                     <span className="btn__label">
                       View MENA Halfmoon Bay
                     </span>
@@ -153,7 +154,7 @@ export default function Dining() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
               </div>
             </article>
@@ -176,7 +177,7 @@ export default function Dining() {
               <p className="body">
                 Make a MENA hotel your base for business appointments, shopping plans or a change of scene. Explore our hotels in Dubai, Riyadh and Dammam to choose the location that works for you.
               </p>
-              <a className="btn btn--outline" href="hotels">
+              <Link className="btn btn--outline" href="/hotels">
                 <span className="btn__label">
                   Explore Our Hotels
                 </span>
@@ -185,7 +186,7 @@ export default function Dining() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </article>
             <article className="tcard">
               <h3 className="title title--sm">
@@ -194,7 +195,7 @@ export default function Dining() {
               <p className="body">
                 Give yourself space to keep your own routine at MENA Aparthotel Dubai. Apartment accommodation offers a practical setting for family visits and extended work trips.
               </p>
-              <a className="btn btn--outline" href="hotels#aparthotel">
+              <Link className="btn btn--outline" href="/hotels#aparthotel">
                 <span className="btn__label">
                   View MENA Aparthotel Dubai
                 </span>
@@ -203,7 +204,7 @@ export default function Dining() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </article>
             <article className="tcard">
               <h3 className="title title--sm">
@@ -212,7 +213,7 @@ export default function Dining() {
               <p className="body">
                 Set aside a few days for a family break or a quieter weekend at MENA Halfmoon Bay. Enjoy the resort’s coastal setting and take the day at your own pace.
               </p>
-              <a className="btn btn--outline" href="hotels#halfmoon">
+              <Link className="btn btn--outline" href="/hotels#halfmoon">
                 <span className="btn__label">
                   View MENA Halfmoon Bay
                 </span>
@@ -221,7 +222,7 @@ export default function Dining() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </article>
             <article className="tcard">
               <h3 className="title title--sm">
@@ -230,7 +231,7 @@ export default function Dining() {
               <p className="body">
                 Bring people together for a business meeting, training session or celebration at selected MENA hotels. Speak to the relevant hotel about its event spaces, catering options and arrangements for your occasion.
               </p>
-              <a className="btn btn--outline" href="contact#form">
+              <Link className="btn btn--outline" href="/contact#form">
                 <span className="btn__label">
                   Enquire About an Event
                 </span>
@@ -239,7 +240,7 @@ export default function Dining() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </article>
           </div>
         </section>
@@ -343,7 +344,7 @@ export default function Dining() {
               </p>
             </div>
             <div className="actions">
-              <a className="btn btn--primary" href="hotels">
+              <Link className="btn btn--primary" href="/hotels">
                 <span className="btn__label">
                   Explore Our Hotels
                 </span>
@@ -352,7 +353,7 @@ export default function Dining() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>

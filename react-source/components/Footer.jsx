@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <footer className="footer">
@@ -13,32 +15,32 @@ export default function Footer() {
             <span className="flink flink--head">
               Explore
             </span>
-            <a className="flink" href="about">
+            <Link className="flink" href="/about">
               About MENA
-            </a>
-            <a className="flink" href="hotels">
+            </Link>
+            <Link className="flink" href="/hotels">
               Our Hotels
-            </a>
-            <a className="flink" href="dining">
+            </Link>
+            <Link className="flink" href="/dining">
               Dining &amp; Experiences
-            </a>
-            <a className="flink" href="gallery">
+            </Link>
+            <Link className="flink" href="/gallery">
               Gallery
-            </a>
-            <a className="flink" href="blog">
+            </Link>
+            <Link className="flink" href="/blog">
               News
-            </a>
-            <a className="flink" href="contact">
+            </Link>
+            <Link className="flink" href="/contact">
               Contact
-            </a>
+            </Link>
           </nav>
           <div className="footer__col--contact">
             <span className="flink flink--head">
               Business
             </span>
-            <a className="fcontact" href="franchise">
+            <Link className="fcontact" href="/franchise">
               Franchise &amp; Development
-            </a>
+            </Link>
             <span className="flink flink--head footer__gap">
               Get in touch
             </span>
@@ -76,54 +78,54 @@ export default function Footer() {
             <span className="flink flink--head">
               Our Hotels
             </span>
-            <a className="fhotel" href="hotels#plaza">
+            <Link className="fhotel" href="/hotels#plaza">
               MENA Plaza Albarsha Dubai
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
-            <a className="fhotel" href="hotels#aparthotel">
+            </Link>
+            <Link className="fhotel" href="/hotels#aparthotel">
               MENA Aparthotel Dubai
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
-            <a className="fhotel" href="hotels#halfmoon">
+            </Link>
+            <Link className="fhotel" href="/hotels#halfmoon">
               MENA Halfmoon Bay
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
-            <a className="fhotel" href="hotels#andalusia">
+            </Link>
+            <Link className="fhotel" href="/hotels#andalusia">
               MENA Andalusia
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
-            <a className="fhotel" href="hotels#nasiriah">
+            </Link>
+            <Link className="fhotel" href="/hotels#nasiriah">
               MENA Hotel Nasiriah
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
-            <a className="fhotel" href="hotels#east">
+            </Link>
+            <Link className="fhotel" href="/hotels#east">
               MENA East Suites
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

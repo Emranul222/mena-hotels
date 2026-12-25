@@ -7,6 +7,8 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
+        {/* images, fonts and data are addressed relative to the site root, whatever page is open */}
+        <base href={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/"} />
         <script dangerouslySetInnerHTML={{ __html: firstVisit }} />
       </Head>
       <body id="top">

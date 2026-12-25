@@ -24,7 +24,7 @@ The finished site is written to `out/` and can be hosted on any static host.
 When the site lives in a sub-folder, set the folder before building:
 
 ```bash
-NEXT_PUBLIC_BASE_PATH=/mena-hotels/react npm run build
+NEXT_PUBLIC_BASE_PATH=/mena-hotels npm run build
 ```
 
 ## Structure
@@ -40,10 +40,14 @@ NEXT_PUBLIC_BASE_PATH=/mena-hotels/react npm run build
 
 ## Notes
 
-- Pages link to each other with plain links (each page is a full load), and `lib/site.js`
-  sets up the interactions once per load. It works on the rendered DOM rather than through
-  React state, so the pages themselves hold no state.
-- News is read from `/api/posts` when a server provides it (see the Node server of the HTML
-  version) and otherwise from `public/assets/data/posts.json`.
+- Navigation is client-side: links to other pages use `next/link`, and links written by the
+  site script (news cards, hotel links) are routed through the Next router in `pages/_app.js`.
+- `lib/site.js` sets up a page's interactions after each navigation and returns a clean-up
+  (listeners, timers, observers, running animations) that runs before the next page. It works
+  on the rendered DOM rather than through React state, so the pages themselves hold no state.
+- `pages/_document.js` sets `<base href>` to the site root, so images, fonts and data use the
+  same relative paths on every page. In-page `#links` are handled in `pages/_app.js`.
+- News is read from `/api/posts` when a server provides it and otherwise from
+  `public/assets/data/posts.json`.
 - The contact and franchise forms post to `/api/enquiries`; on static hosting there is no
   server, so they show the "could not be sent" message.

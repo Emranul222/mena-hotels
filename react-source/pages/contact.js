@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Layout from "../components/Layout";
 
 export default function Contact() {
@@ -39,7 +40,7 @@ export default function Contact() {
                 For availability, an existing reservation or a question about your stay, please contact your chosen hotel directly. You will find its contact details and booking options on the hotel website.
               </p>
               <div className="actions">
-                <a className="btn btn--outline" href="hotels">
+                <Link className="btn btn--outline" href="/hotels">
                   <span className="btn__label">
                     Find Your Hotel
                   </span>
@@ -48,8 +49,8 @@ export default function Contact() {
                       <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                     </svg>
                   </span>
-                </a>
-                <a className="btn btn--primary" href="hotels">
+                </Link>
+                <Link className="btn btn--primary" href="/hotels">
                   <span className="btn__label">
                     Book Now
                   </span>
@@ -58,7 +59,7 @@ export default function Contact() {
                       <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                     </svg>
                   </span>
-                </a>
+                </Link>
               </div>
             </article>
             <article className="tcard">
@@ -87,7 +88,7 @@ export default function Contact() {
                 Planning a hotel or considering a new direction for an existing property? Share your project details through our Franchise &amp; Development enquiry form.
               </p>
               <div className="actions">
-                <a className="btn btn--primary" href="franchise#enquiry">
+                <Link className="btn btn--primary" href="/franchise#enquiry">
                   <span className="btn__label">
                     Submit a Project Enquiry
                   </span>
@@ -96,7 +97,7 @@ export default function Contact() {
                       <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                     </svg>
                   </span>
-                </a>
+                </Link>
               </div>
             </article>
           </div>

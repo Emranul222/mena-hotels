@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Layout from "../components/Layout";
 
 export default function NotFound() {
@@ -25,7 +26,7 @@ export default function NotFound() {
               Return to the homepage or explore our hotels to continue.
             </p>
             <div className="hero__actions" data-hero-cta="">
-              <a className="btn" href="./">
+              <Link className="btn" href="/">
                 <span className="btn__label">
                   Back to Home
                 </span>
@@ -34,8 +35,8 @@ export default function NotFound() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
-              <a className="btn btn--dark" href="hotels">
+              </Link>
+              <Link className="btn btn--dark" href="/hotels">
                 <span className="btn__label">
                   Our Hotels
                 </span>
@@ -44,7 +45,7 @@ export default function NotFound() {
                     <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>
