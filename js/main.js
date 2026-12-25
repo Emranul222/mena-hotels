@@ -513,6 +513,27 @@
     }, { threshold: .3 }).observe(el);
   });
 
+  /* ---------- page loader: first page of a visit; the page intro starts as it lifts ---------- */
+  var intro = null, introDue = false;
+  function runIntro() { introDue = true; if (intro) intro(); }
+  var loader = $("[data-loader]"), root = document.documentElement;
+  if (loader && root.classList.contains("loading")) {
+    var shownAt = Date.now(), lifted = false;
+    var lift = function () {
+      if (lifted) return;
+      lifted = true;
+      setTimeout(function () {
+        loader.classList.add("is-done");
+        root.classList.add("lifted");
+        try { sessionStorage.setItem("menaSeen", "1"); } catch (e) {}
+        runIntro();
+        setTimeout(function () { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 900);
+      }, Math.max(0, (reduce ? 400 : 1900) - (Date.now() - shownAt)));
+    };
+    if (document.readyState === "complete") lift(); else window.addEventListener("load", lift);
+    setTimeout(lift, 5000);
+  } else runIntro();
+
   if (!hasGsap || reduce || !("IntersectionObserver" in window)) return; // static layout, no motion
 
   /* ------------------------------------------------------------------
@@ -583,23 +604,6 @@
   var started = false;
   function once() { if (!started) { started = true; start(); } }
   function begin() { fontsReady.then(once); setTimeout(once, 2500); }
-
-  /* ---------- page loader: first page of a visit; the page intro starts as it lifts ---------- */
-  var loader = $("[data-loader]"), root = document.documentElement;
-  if (loader && root.classList.contains("loading")) {
-    var shownAt = Date.now(), lifted = false;
-    var lift = function () {
-      if (lifted) return;
-      lifted = true;
-      setTimeout(function () {
-        loader.classList.add("is-done");
-        root.classList.add("lifted");
-        try { sessionStorage.setItem("menaSeen", "1"); } catch (e) {}
-        begin();
-        setTimeout(function () { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 900);
-      }, Math.max(0, (reduce ? 400 : 1900) - (Date.now() - shownAt)));
-    };
-    if (document.readyState === "complete") lift(); else window.addEventListener("load", lift);
-    setTimeout(lift, 5000);
-  } else begin();
+  intro = begin;
+  if (introDue) begin();
 })();

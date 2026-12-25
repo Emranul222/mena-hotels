@@ -1,0 +1,149 @@
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <div className="footer__main">
+        <div className="footer__brand">
+          <img src="assets/img/logo.png" alt="MENA Hotels &amp; Resorts" width="445" height="205" loading="lazy" />
+          <p>
+            Warm Arabian hospitality across hotels, apartments and resort stays in Saudi Arabia and the UAE.
+          </p>
+        </div>
+        <div className="footer__cols">
+          <nav className="footer__col--links" aria-label="Explore">
+            <span className="flink flink--head">
+              Explore
+            </span>
+            <a className="flink" href="about">
+              About MENA
+            </a>
+            <a className="flink" href="hotels">
+              Our Hotels
+            </a>
+            <a className="flink" href="dining">
+              Dining &amp; Experiences
+            </a>
+            <a className="flink" href="gallery">
+              Gallery
+            </a>
+            <a className="flink" href="blog">
+              News
+            </a>
+            <a className="flink" href="contact">
+              Contact
+            </a>
+          </nav>
+          <div className="footer__col--contact">
+            <span className="flink flink--head">
+              Business
+            </span>
+            <a className="fcontact" href="franchise">
+              Franchise &amp; Development
+            </a>
+            <span className="flink flink--head footer__gap">
+              Get in touch
+            </span>
+            <span className="fcontact">
+              <img src="assets/icons/pin.svg" alt="" />
+              4a Street – Al Barsha 1
+            </span>
+            <a className="fcontact" href="mailto:info@menahotelgroup.com">
+              <img src="assets/icons/mail.svg" alt="" />
+              info@menahotelgroup.com
+            </a>
+            <a className="fcontact" href="tel:+97143417474">
+              <img className="sm" src="assets/icons/phone.svg" alt="" />
+              +97143417474
+            </a>
+            <div className="social">
+              <a href="#" aria-label="Facebook">
+                <img src="assets/icons/facebook.svg" alt="" />
+              </a>
+              <a href="#" aria-label="Instagram">
+                <img src="assets/icons/instagram.svg" alt="" />
+              </a>
+              <a href="#" aria-label="X">
+                <img src="assets/icons/twitter.svg" alt="" />
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <img src="assets/icons/linkedin.svg" alt="" />
+              </a>
+              <a href="#" aria-label="YouTube">
+                <img src="assets/icons/youtube.svg" alt="" />
+              </a>
+            </div>
+          </div>
+          <div className="footer__col--hotels">
+            <span className="flink flink--head">
+              Our Hotels
+            </span>
+            <a className="fhotel" href="hotels#plaza">
+              MENA Plaza Albarsha Dubai
+              <span>
+                <svg viewBox="0 0 34 24" aria-hidden="true">
+                  <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
+                </svg>
+              </span>
+            </a>
+            <a className="fhotel" href="hotels#aparthotel">
+              MENA Aparthotel Dubai
+              <span>
+                <svg viewBox="0 0 34 24" aria-hidden="true">
+                  <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
+                </svg>
+              </span>
+            </a>
+            <a className="fhotel" href="hotels#halfmoon">
+              MENA Halfmoon Bay
+              <span>
+                <svg viewBox="0 0 34 24" aria-hidden="true">
+                  <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
+                </svg>
+              </span>
+            </a>
+            <a className="fhotel" href="hotels#andalusia">
+              MENA Andalusia
+              <span>
+                <svg viewBox="0 0 34 24" aria-hidden="true">
+                  <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
+                </svg>
+              </span>
+            </a>
+            <a className="fhotel" href="hotels#nasiriah">
+              MENA Hotel Nasiriah
+              <span>
+                <svg viewBox="0 0 34 24" aria-hidden="true">
+                  <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
+                </svg>
+              </span>
+            </a>
+            <a className="fhotel" href="hotels#east">
+              MENA East Suites
+              <span>
+                <svg viewBox="0 0 34 24" aria-hidden="true">
+                  <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <p className="footer__legal">
+        <a href="#">
+          Privacy Policy
+        </a>
+        {" "}
+        <span aria-hidden="true">
+          |
+        </span>
+        {" "}
+        <a href="#">
+          Terms &amp; Conditions
+        </a>
+      </p>
+      <p className="footer__copy">
+        © 2026 MENA Hotels &amp; Resorts. All rights reserved.
+      </p>
+      <img className="footer__m" src="assets/img/footer-m.png" alt="" />
+    </footer>
+  );
+}
