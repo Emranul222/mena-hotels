@@ -1140,3 +1140,8 @@ a.fcontact--dark:hover{color:var(--cyan)}
 @media (max-width:1024px){.hero--page.hero--text:not(.hero--full){min-height:52rem;padding-bottom:7rem}.hero--page.hero--text:not(.hero--full) .hero__content{margin-top:21rem}}
 @media (max-width:640px){.hero--page.hero--text:not(.hero--full){min-height:48rem;padding-bottom:6rem}.hero--page.hero--text:not(.hero--full) .hero__content{margin-top:17rem}}
 @media (max-width:640px){.hero--page.hero--art .hero__bg img{object-position:center top}}
+/* shorter home hero */
+.hero.hero--art:not(.hero--page){height:80rem}
+.hero.hero--art:not(.hero--page) .hero__content{margin-top:11rem}
+@media (max-width:1024px){.hero.hero--art:not(.hero--page){height:70rem}}
+@media (max-width:640px){.hero.hero--art:not(.hero--page){height:auto;min-height:66rem;padding:15rem 0 8rem}.hero.hero--art:not(.hero--page) .hero__content{margin-top:0}}
