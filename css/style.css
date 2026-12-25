@@ -1133,3 +1133,10 @@ a.fcontact--dark:hover{color:var(--cyan)}
 .hero__bg picture{display:block;width:100%;height:100%}
 .hero--art.hero--text::after{display:none}
 @media (min-width:1025px){#dining .hcard:first-child .hcard__media{min-height:0;aspect-ratio:852/958}}
+/* shorter inner-page hero */
+.hero--page.hero--text:not(.hero--full){height:auto;min-height:61rem;padding-bottom:9rem}
+.hero--page.hero--text:not(.hero--full) .hero__content{margin-top:26rem}
+.hero--page.hero--text:not(.hero--full) .hero__bg{inset:-3rem -1.5rem -3rem -3.2rem}
+@media (max-width:1024px){.hero--page.hero--text:not(.hero--full){min-height:52rem;padding-bottom:7rem}.hero--page.hero--text:not(.hero--full) .hero__content{margin-top:21rem}}
+@media (max-width:640px){.hero--page.hero--text:not(.hero--full){min-height:48rem;padding-bottom:6rem}.hero--page.hero--text:not(.hero--full) .hero__content{margin-top:17rem}}
+@media (max-width:640px){.hero--page.hero--art .hero__bg img{object-position:center top}}
