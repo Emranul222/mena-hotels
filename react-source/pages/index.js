@@ -480,7 +480,7 @@ export default function Home() {
             <div className="actions actions--center">
               <Link className="btn btn--primary" href="/hotels">
                 <span className="btn__label">
-                  Book Now
+                  See Hotels
                 </span>
                 <span className="btn__icon">
                   <svg viewBox="0 0 34 24" aria-hidden="true">
