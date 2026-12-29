@@ -31,56 +31,56 @@ export default function Header({ active = "" }) {
               </Link>
               <div className="mega" aria-label="Our hotels">
                 <div className="mega__row">
-                  <Link className="mega__card" href="/hotels#plaza">
+                  <a className="mega__card" href="http://148.66.156.206:3001/" target="_blank" rel="noopener">
                     <span className="mega__name">
                       MENA Plaza Albarsha Dubai
                     </span>
                     <span className="mega__img">
                       <img src="assets/img/menu-8.jpg" alt="" loading="lazy" />
                     </span>
-                  </Link>
-                  <Link className="mega__card" href="/hotels#aparthotel">
+                  </a>
+                  <a className="mega__card" href="http://148.66.156.206:3002/" target="_blank" rel="noopener">
                     <span className="mega__name">
                       MENA Aparthotel Dubai
                     </span>
                     <span className="mega__img">
                       <img src="assets/img/menu-7.jpg" alt="" loading="lazy" />
                     </span>
-                  </Link>
-                  <Link className="mega__card" href="/hotels#halfmoon">
+                  </a>
+                  <a className="mega__card" href="http://148.66.156.206:3003/" target="_blank" rel="noopener">
                     <span className="mega__name">
                       MENA Halfmoon Bay
                     </span>
                     <span className="mega__img">
                       <img src="assets/img/menu-6.jpg" alt="" loading="lazy" />
                     </span>
-                  </Link>
+                  </a>
                 </div>
                 <div className="mega__row">
-                  <Link className="mega__card" href="/hotels#andalusia">
+                  <a className="mega__card" href="http://148.66.156.206:3006/" target="_blank" rel="noopener">
                     <span className="mega__name">
                       MENA Andalusia
                     </span>
                     <span className="mega__img">
                       <img src="assets/img/menu-1.jpg" alt="" loading="lazy" />
                     </span>
-                  </Link>
-                  <Link className="mega__card" href="/hotels#nasiriah">
+                  </a>
+                  <a className="mega__card" href="http://148.66.156.206:3004/" target="_blank" rel="noopener">
                     <span className="mega__name">
                       MENA Hotel Nasiriah
                     </span>
                     <span className="mega__img">
                       <img src="assets/img/menu-2.jpg" alt="" loading="lazy" />
                     </span>
-                  </Link>
-                  <Link className="mega__card" href="/hotels#east">
+                  </a>
+                  <a className="mega__card" href="http://148.66.156.206:3007/" target="_blank" rel="noopener">
                     <span className="mega__name">
                       MENA East Suites
                     </span>
                     <span className="mega__img">
                       <img src="assets/img/menu-3.jpg" alt="" loading="lazy" />
                     </span>
-                  </Link>
+                  </a>
                 </div>
               </div>
             </div>
@@ -143,24 +143,24 @@ export default function Header({ active = "" }) {
             <Link href="/hotels">
               All Hotels
             </Link>
-            <Link href="/hotels#plaza">
+            <a href="http://148.66.156.206:3001/" target="_blank" rel="noopener">
               MENA Plaza Albarsha Dubai
-            </Link>
-            <Link href="/hotels#aparthotel">
+            </a>
+            <a href="http://148.66.156.206:3002/" target="_blank" rel="noopener">
               MENA Aparthotel Dubai
-            </Link>
-            <Link href="/hotels#halfmoon">
+            </a>
+            <a href="http://148.66.156.206:3003/" target="_blank" rel="noopener">
               MENA Halfmoon Bay
-            </Link>
-            <Link href="/hotels#andalusia">
+            </a>
+            <a href="http://148.66.156.206:3006/" target="_blank" rel="noopener">
               MENA Andalusia
-            </Link>
-            <Link href="/hotels#nasiriah">
+            </a>
+            <a href="http://148.66.156.206:3004/" target="_blank" rel="noopener">
               MENA Hotel Nasiriah
-            </Link>
-            <Link href="/hotels#east">
+            </a>
+            <a href="http://148.66.156.206:3007/" target="_blank" rel="noopener">
               MENA East Suites
-            </Link>
+            </a>
           </div>
         </div>
         <Link className={cx("", active === "dining.html")} aria-current={active === "dining.html" ? "page" : undefined} href="/dining">

@@ -1,6 +1,6 @@
-__turbopack_load_page_chunks__("/hotels", [
+__turbopack_load_page_chunks__("/dining", [
   "static/chunks/0xzamtvqw88g6.js",
   "static/chunks/00fn_ydddq0zh.js",
-  "static/chunks/0ok4jk-eva38y.js",
+  "static/chunks/0azjaktcqduvc.js",
   "static/chunks/turbopack-2tkc4ajuusuy3.js"
 ])

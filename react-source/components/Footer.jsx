@@ -78,54 +78,54 @@ export default function Footer() {
             <span className="flink flink--head">
               Our Hotels
             </span>
-            <Link className="fhotel" href="/hotels#plaza">
+            <a className="fhotel" href="http://148.66.156.206:3001/" target="_blank" rel="noopener">
               MENA Plaza Albarsha Dubai
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </Link>
-            <Link className="fhotel" href="/hotels#aparthotel">
+            </a>
+            <a className="fhotel" href="http://148.66.156.206:3002/" target="_blank" rel="noopener">
               MENA Aparthotel Dubai
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </Link>
-            <Link className="fhotel" href="/hotels#halfmoon">
+            </a>
+            <a className="fhotel" href="http://148.66.156.206:3003/" target="_blank" rel="noopener">
               MENA Halfmoon Bay
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </Link>
-            <Link className="fhotel" href="/hotels#andalusia">
+            </a>
+            <a className="fhotel" href="http://148.66.156.206:3006/" target="_blank" rel="noopener">
               MENA Andalusia
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </Link>
-            <Link className="fhotel" href="/hotels#nasiriah">
+            </a>
+            <a className="fhotel" href="http://148.66.156.206:3004/" target="_blank" rel="noopener">
               MENA Hotel Nasiriah
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </Link>
-            <Link className="fhotel" href="/hotels#east">
+            </a>
+            <a className="fhotel" href="http://148.66.156.206:3007/" target="_blank" rel="noopener">
               MENA East Suites
               <span>
                 <svg viewBox="0 0 34 24" aria-hidden="true">
                   <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                 </svg>
               </span>
-            </Link>
+            </a>
           </div>
         </div>
       </div>
