@@ -40,19 +40,9 @@ export default function Contact() {
                 For availability, an existing reservation or a question about your stay, please contact your chosen hotel directly. You will find its contact details and booking options on the hotel website.
               </p>
               <div className="actions">
-                <Link className="btn btn--outline" href="/hotels">
-                  <span className="btn__label">
-                    Find Your Hotel
-                  </span>
-                  <span className="btn__icon">
-                    <svg viewBox="0 0 34 24" aria-hidden="true">
-                      <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
-                    </svg>
-                  </span>
-                </Link>
                 <Link className="btn btn--primary" href="/hotels">
                   <span className="btn__label">
-                    Book Now
+                    Find Your Hotel
                   </span>
                   <span className="btn__icon">
                     <svg viewBox="0 0 34 24" aria-hidden="true">
