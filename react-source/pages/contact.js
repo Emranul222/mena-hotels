@@ -72,10 +72,18 @@ export default function Contact() {
               <p className="body">
                 For general enquiries, business opportunities or information about MENA Hotels &amp; Resorts, use the form below or contact us by email.
               </p>
-              <a className="fcontact fcontact--dark" href="mailto:info@menahotelgroup.com">
+              <a className="fcontact fcontact--dark" href="mailto:info@baanholding.com">
                 <img src="assets/icons/mail.svg" alt="" />
-                info@menahotelgroup.com
+                info@baanholding.com
               </a>
+              <a className="fcontact fcontact--dark" href="tel:+966114134444">
+                <img className="sm" src="assets/icons/phone.svg" alt="" />
+                +966 11 413 4444
+              </a>
+              <span className="fcontact fcontact--dark">
+                <img src="assets/icons/pin.svg" alt="" />
+                2757 Northern Ring Road, Al Murooj, Riyadh Exit 5, Riyadh, 12283, SA
+              </span>
             </article>
             <article className="tcard">
               <p className="eyebrow">

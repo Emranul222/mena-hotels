@@ -1166,3 +1166,7 @@ html.loading .loader{position:fixed;inset:0;z-index:9999;display:flex;align-item
 @keyframes bar-run{from{transform:translateX(-110%)}to{transform:translateX(230%)}}
 @media (max-width:640px){.loader__leaf{width:78vw}.loader__mark img{width:26rem}.loader__bar{width:20rem;height:.3rem}}
 @media (prefers-reduced-motion:reduce){.loader__leaf svg,.loader__mark,.loader__bar::after{animation:none}}
+.fcontact img{flex:none}
+.fcontact{align-items:flex-start}
+.fcontact img{margin-top:.2rem}
+.fcontact img.sm{margin-top:.6rem}

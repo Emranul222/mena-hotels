@@ -46,15 +46,15 @@ export default function Footer() {
             </span>
             <span className="fcontact">
               <img src="assets/icons/pin.svg" alt="" />
-              4a Street – Al Barsha 1
+              2757 Northern Ring Road, Al Murooj, Riyadh Exit 5, Riyadh, 12283, SA
             </span>
-            <a className="fcontact" href="mailto:info@menahotelgroup.com">
+            <a className="fcontact" href="mailto:info@baanholding.com">
               <img src="assets/icons/mail.svg" alt="" />
-              info@menahotelgroup.com
+              info@baanholding.com
             </a>
-            <a className="fcontact" href="tel:+97143417474">
+            <a className="fcontact" href="tel:+966114134444">
               <img className="sm" src="assets/icons/phone.svg" alt="" />
-              +97143417474
+              +966 11 413 4444
             </a>
             <div className="social">
               <a href="#" aria-label="Facebook">
