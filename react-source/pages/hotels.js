@@ -251,18 +251,6 @@ export default function Hotels() {
                 Visit your preferred hotel for accommodation details, available facilities and direct booking.
               </p>
             </div>
-            <div className="actions actions--center">
-              <a className="btn btn--primary" href="#hotels">
-                <span className="btn__label">
-                  Book Now
-                </span>
-                <span className="btn__icon">
-                  <svg viewBox="0 0 34 24" aria-hidden="true">
-                    <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
-                  </svg>
-                </span>
-              </a>
-            </div>
           </div>
         </section>
       </main>
