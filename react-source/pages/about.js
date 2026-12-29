@@ -343,34 +343,6 @@ export default function About() {
             <use href="#leaf" />
           </svg>
         </section>
-        <section className="place place--map" id="location">
-          <svg className="leaf" data-leaf="" aria-hidden="true">
-            <use href="#leaf" />
-          </svg>
-          <div className="map map--wide" data-map="">
-            <img className="map__img" src="assets/img/map.jpg" alt="Map of Dubai showing MENA ApartHotel in Al Barsha" loading="lazy" />
-            <div className="map__card" data-map-card="">
-              <div className="section-head">
-                <h3 className="title title--sm">
-                  Interactive City Map
-                </h3>
-                <p className="lead">
-                  Located in the vibrant heart of downtown, our hotel is just minutes from major attractions, business districts, and cultural landmarks, offering unparalleled access to the city's best.
-                </p>
-              </div>
-              <a className="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=MENA+ApartHotel+Al+Barsha+Dubai">
-                <span className="btn__label">
-                  Get Directions
-                </span>
-                <span className="btn__icon">
-                  <svg viewBox="0 0 34 24" aria-hidden="true">
-                    <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
-                  </svg>
-                </span>
-              </a>
-            </div>
-          </div>
-        </section>
       </main>
     </Layout>
   );

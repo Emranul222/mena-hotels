@@ -129,19 +129,6 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <p className="footer__legal">
-        <a href="#">
-          Privacy Policy
-        </a>
-        {" "}
-        <span aria-hidden="true">
-          |
-        </span>
-        {" "}
-        <a href="#">
-          Terms &amp; Conditions
-        </a>
-      </p>
       <p className="footer__copy">
         © 2026 MENA Hotels &amp; Resorts. All rights reserved.
       </p>
