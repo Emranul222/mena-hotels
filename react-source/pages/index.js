@@ -144,7 +144,7 @@ export default function Home() {
                   <div className="hotel-card__media">
                     <img src="assets/img/hotel-plaza.webp" alt="MENA Plaza Albarsha Dubai" loading="lazy" />
                   </div>
-                  <Link className="btn btn--primary" href="/hotels#plaza">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3001/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       Explore Hotel
                     </span>
@@ -153,7 +153,7 @@ export default function Home() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </Link>
+                  </a>
                 </article>
                 <article className="hotel-card hotel-card--info">
                   <div className="hotel-card__text">
@@ -173,7 +173,7 @@ export default function Home() {
                   <div className="hotel-card__media">
                     <img src="assets/img/hotel-aparthotel.webp" alt="MENA Aparthotel Dubai" loading="lazy" />
                   </div>
-                  <Link className="btn btn--primary" href="/hotels#aparthotel">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3002/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       Explore Hotel
                     </span>
@@ -182,7 +182,7 @@ export default function Home() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </Link>
+                  </a>
                 </article>
                 <article className="hotel-card hotel-card--info">
                   <div className="hotel-card__text">
@@ -202,7 +202,7 @@ export default function Home() {
                   <div className="hotel-card__media">
                     <img src="assets/img/hotel-halfmoon.webp" alt="MENA Halfmoon Bay" loading="lazy" />
                   </div>
-                  <Link className="btn btn--primary" href="/hotels#halfmoon">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3003/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       Explore Hotel
                     </span>
@@ -211,7 +211,7 @@ export default function Home() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </Link>
+                  </a>
                 </article>
                 <article className="hotel-card hotel-card--info">
                   <div className="hotel-card__text">
@@ -231,7 +231,7 @@ export default function Home() {
                   <div className="hotel-card__media">
                     <img src="assets/img/hotel-andalusia.webp" alt="MENA Andalusia" loading="lazy" />
                   </div>
-                  <Link className="btn btn--primary" href="/hotels#andalusia">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3006/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       Explore Hotel
                     </span>
@@ -240,7 +240,7 @@ export default function Home() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </Link>
+                  </a>
                 </article>
                 <article className="hotel-card hotel-card--info">
                   <div className="hotel-card__text">
@@ -260,7 +260,7 @@ export default function Home() {
                   <div className="hotel-card__media">
                     <img src="assets/img/hotel-nasiriah.webp" alt="MENA Hotel Nasiriah" loading="lazy" />
                   </div>
-                  <Link className="btn btn--primary" href="/hotels#nasiriah">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3004/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       Explore Hotel
                     </span>
@@ -269,7 +269,7 @@ export default function Home() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </Link>
+                  </a>
                 </article>
                 <article className="hotel-card hotel-card--info">
                   <div className="hotel-card__text">
@@ -289,7 +289,7 @@ export default function Home() {
                   <div className="hotel-card__media">
                     <img src="assets/img/hotel-east-suites.webp" alt="MENA East Suites" loading="lazy" />
                   </div>
-                  <Link className="btn btn--primary" href="/hotels#east">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3007/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       Explore Hotel
                     </span>
@@ -298,7 +298,7 @@ export default function Home() {
                         <path d="M9 20.25L25.25 4M25.25 16.5V4H12.75" />
                       </svg>
                     </span>
-                  </Link>
+                  </a>
                 </article>
               </div>
             </div>

@@ -60,7 +60,7 @@ export default function Hotels() {
                   Stay close to Mall of the Emirates in a contemporary Al Barsha hotel that makes room for work and time away. Comfortable accommodation and on-site dining provide a welcoming setting for business travellers, couples and families visiting Dubai.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="#" data-hotel-link="plaza">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3001/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       View Hotel
                     </span>
@@ -91,7 +91,7 @@ export default function Hotels() {
                   Enjoy the space and privacy of apartment accommodation with the convenience of a hotel stay. Located in Al Barsha, close to Mall of the Emirates, MENA Aparthotel Dubai is suited to family visits, work assignments and longer stays in the city.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="#" data-hotel-link="aparthotel">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3002/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       View Hotel
                     </span>
@@ -127,7 +127,7 @@ export default function Hotels() {
                   Take a break by the coast at MENA Halfmoon Bay. The resort’s beach setting and relaxed surroundings make it a welcoming choice for family holidays and weekends away, with on-site dining and room to enjoy time together.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="#" data-hotel-link="halfmoon">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3003/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       View Hotel
                     </span>
@@ -158,7 +158,7 @@ export default function Hotels() {
                   Make yourself comfortable in Riyadh with a choice of rooms and suites and the convenience of on-site dining. MENA Andalusia welcomes business and leisure travellers looking for a comfortable place to rest, meet and prepare for the day ahead.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="#" data-hotel-link="andalusia">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3006/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       View Hotel
                     </span>
@@ -189,7 +189,7 @@ export default function Hotels() {
                   Stay in Riyadh’s Al Nasiriah district, with access to the city’s government offices and shopping areas. Guest rooms and suites, on-site dining and meeting and event spaces make MENA Hotel Nasiriah a practical choice for business visits and leisure stays.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="#" data-hotel-link="nasiriah">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3004/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       View Hotel
                     </span>
@@ -220,7 +220,7 @@ export default function Hotels() {
                   Whether you are travelling for work or planning time away, MENA East Suites offers a welcoming place to stay on Saudi Arabia’s eastern coast. Discover the hotel and plan your visit with the warmth of MENA hospitality.
                 </p>
                 <div className="actions">
-                  <a className="btn btn--primary" href="#" data-hotel-link="east">
+                  <a className="btn btn--primary" href="http://148.66.156.206:3007/" target="_blank" rel="noopener">
                     <span className="btn__label">
                       View Hotel
                     </span>

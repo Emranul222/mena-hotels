@@ -250,6 +250,8 @@ export default function initSite() {
     var home = $("[data-news-home]"), page = $("[data-news-page]"), article = $("[data-article]"), related = $("[data-news-related]");
     if (!home && !page && !article) return;
 
+    var HOTEL_URLS = { plaza: "http://148.66.156.206:3001/", aparthotel: "http://148.66.156.206:3002/", halfmoon: "http://148.66.156.206:3003/",
+      nasiriah: "http://148.66.156.206:3004/", andalusia: "http://148.66.156.206:3006/", east: "http://148.66.156.206:3007/" };
     var HOTEL_NAMES = { plaza: "MENA Plaza Albarsha Dubai", aparthotel: "MENA Aparthotel Dubai", halfmoon: "MENA Halfmoon Bay", andalusia: "MENA Andalusia", nasiriah: "MENA Hotel Nasiriah", east: "MENA East Suites" };
     var ARROW = '<svg viewBox="0 0 34 24" aria-hidden="true"><path d="M9 20.25L25.25 4M25.25 16.5V4H12.75"/></svg>';
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -350,7 +352,7 @@ export default function initSite() {
       hotel.hidden = !HOTEL_NAMES[p.hotel];
       if (HOTEL_NAMES[p.hotel]) {
         $("[data-article-hotel-name]").textContent = HOTEL_NAMES[p.hotel];
-        $("[data-article-hotel-link]").href = "hotels#" + p.hotel;
+        var hl = $("[data-article-hotel-link]"); hl.href = HOTEL_URLS[p.hotel] || "hotels"; hl.target = "_blank"; hl.rel = "noopener";
       }
 
       var nav = $("[data-article-nav]");
